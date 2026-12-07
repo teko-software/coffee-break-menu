@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coffee Break Oberá · Menú digital</title>
+<meta name="description" content="Menú digital de Coffee Break Oberá: café de especialidad, copas heladas, affogatos y pastelería casera. Armá tu pedido y envialo por WhatsApp.">
+<meta name="theme-color" content="#361A03">
+<meta name="color-scheme" content="light">
+<!-- DEMO: oculta de buscadores hasta que Coffee Break apruebe la web. Quitar esta línea y robots.txt al publicar oficialmente. -->
+<meta name="robots" content="noindex, nofollow">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Coffee Break Oberá · Menú digital">
+<meta property="og:description" content="Tomate un break, date un gusto. Café, copas heladas y pastelería casera en Oberá.">
+<meta property="og:image" content="img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="img/coffee-break-logo.png">
+<link rel="apple-touch-icon" href="img/coffee-break-logo.png">
+<link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css?v=1.5.1">
+<link rel="stylesheet" href="css/base.css?v=1.5.1">
+<link rel="stylesheet" href="css/layout.css?v=1.5.1">
+<link rel="stylesheet" href="css/components.css?v=1.5.1">
+<link rel="stylesheet" href="css/animations.css?v=1.5.1">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Coffee Break Oberá",
+  "image": "img/og-image.jpg",
+  "servesCuisine": ["Café", "Pastelería"],
+  "priceRange": "$$",
+  "telephone": "+54 3755 659505",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Buenos Aires 228",
+    "addressLocality": "Oberá",
+    "addressRegion": "Misiones",
+    "addressCountry": "AR"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "11:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "16:30", "closes": "20:30" }
+  ],
+  "sameAs": ["https://www.instagram.com/coffeebreakobera/"]
+}
+</script>
+</head>
+<body>
+
+<!-- Íconos reutilizables -->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l-1 12a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 7Z M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 21h16M5 21v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7M5 16c2 1 3-1 4.5-1s2.5 2 4.5 1 3-1 5 0M12 12V8M12 5.5c.8-.8.8-1.7 0-2.5-.8.8-.8 1.7 0 2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bean" viewBox="0 0 40 56"><ellipse cx="20" cy="28" rx="17" ry="25" fill="currentColor"/><path d="M20 5c-7 9 7 17 0 28s7 15 0 18" fill="none" stroke="#F8F3E7" stroke-opacity=".55" stroke-width="2.6" stroke-linecap="round"/></symbol>
+</svg>
+
+<!-- Pantalla de carga: la taza se llena según lo que va cargando -->
+<div class="preloader" id="preloader" role="status" aria-live="polite">
+  <div class="preloader__inner">
+    <svg class="preloader__cup" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><clipPath id="cupClip"><path d="M22 50H90V78A26 26 0 0 1 64 104H48A26 26 0 0 1 22 78Z"/></clipPath></defs>
+      <g class="steam" transform="translate(28 -2) scale(.9)"><path d="M15 48c-6-8 6-12 0-22s6-14 0-24"/><path d="M30 48c-6-8 6-12 0-22s6-14 0-24"/><path d="M45 48c-6-8 6-12 0-22s6-14 0-24"/></g>
+      <g clip-path="url(#cupClip)">
+        <g class="preloader__liquid">
+          <path class="preloader__wave preloader__wave--back" d="M-60 47q15-6 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V130H-60Z"/>
+          <path class="preloader__wave" d="M-60 50q15-6 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0V130H-60Z"/>
+        </g>
+      </g>
+      <path class="preloader__outline" d="M22 50H90V78A26 26 0 0 1 64 104H48A26 26 0 0 1 22 78Z M90 58h6a12 12 0 0 1 0 24h-7 M10 112H102"/>
+    </svg>
+    <p>Preparando tu café<b id="loadPct">0%</b></p>
+  </div>
+</div>
+<noscript><style>
+  .preloader { display: none; } html body { overflow: auto; }
+  .nav, .reveal, .stagger > *, .hero__copy > *, [data-split] .w > span, .hero__seal, .hero__scroll { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+</style></noscript>
+
+<a class="skip-link" href="#menu">Saltar al menú</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="nav__brand" aria-label="Coffee Break, ir al inicio">
+    <img src="img/coffee-break-logo-crema.png" data-light="img/coffee-break-logo-crema.png" data-dark="img/coffee-break-logo.png" alt="Coffee Break" width="56" height="54">
+  </a>
+  <nav class="nav__links" id="navLinks" aria-label="Secciones">
+    <a href="#antojos">Antojos</a>
+    <a href="#menu">Menú</a>
+    <a href="#combos">Combos</a>
+    <a href="#sorpresa">Sorpresa Break</a>
+    <a href="#cumples">Cumples</a>
+    <a href="#visitanos">Visitanos</a>
+  </nav>
+  <div class="nav__actions">
+    <span class="status js-status"><i aria-hidden="true"></i><b>—</b></span>
+    <button type="button" class="cart-btn" id="cartBtn" aria-label="Ver pedido, vacío">
+      <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
+      <span class="cart-btn__count" id="cartCount" aria-hidden="true">0</span>
+    </button>
+    <button type="button" class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-label="Bienvenida">
+  <div class="hero__bg"><img src="img/hero.jpg" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <svg class="bean bean--h2" data-speed=".18" aria-hidden="true"><use href="#i-bean"></use></svg>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light hero__eyebrow"><span class="js-status status status--hero"><i aria-hidden="true"></i><b>—</b></span> Cafetería & Confitería · Oberá</p>
+      <h1 data-split>Tomate un <em>break</em>,<br>date un gusto.</h1>
+      <p class="hero__lead">Café de especialidad, copas heladas y pastelería casera hecha cada día. Elegí lo que se te antoje, armá tu pedido y mandalo por WhatsApp.</p>
+      <div class="hero__cta">
+        <a href="#menu" class="btn btn--light">Ver el menú <svg class="icon" aria-hidden="true"><use href="#i-chev"></use></svg></a>
+        <a href="#" class="btn btn--ghost js-wa"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Pedir por WhatsApp</a>
+      </div>
+      <ul class="hero__facts">
+        <li><b>10% OFF</b><span>pagando en efectivo</span></li>
+        <li><b>Lun a Sáb</b><span>8:00–11:30 · 16:30–20:30</span></li>
+        <li><b>Sin TACC</b><span>opciones gluten free</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="seal hero__seal" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">DESCUENTO EN EFECTIVO · DESCUENTO ·</textPath></text></svg>
+    <b>10%<small>OFF</small></b>
+  </div>
+  <a href="#antojos" class="hero__scroll" aria-label="Bajar a los antojos">
+    <!-- Computadora: mouse con la ruedita -->
+    <span class="hero__mouse" aria-hidden="true"><span></span></span>
+    <!-- Celular: dedo que desliza hacia arriba, como al usar el teléfono -->
+    <span class="hero__swipe" aria-hidden="true">
+      <span class="hero__trail"></span>
+      <svg class="hero__hand" viewBox="0 0 34 44"><path d="M13 21V6a3.5 3.5 0 0 1 7 0v12l7.2 1.6a4 4 0 0 1 3.1 4.4l-1.4 10A8 8 0 0 1 21 41h-4.5a8 8 0 0 1-6.6-3.5L4.3 29.2a3 3 0 0 1 4.6-3.8L13 29Z"/></svg>
+    </span>
+    <small class="hero__scroll-txt" aria-hidden="true">Deslizá</small>
+  </a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Pistacho Cream Latte</span><i>✦</i><span>Roll de Canela</span><i>✦</i><span>Copa Helada Oreo</span><i>✦</i><span>Affogato Dubai</span><i>✦</i><span>Croissants Smasheados</span><i>✦</i><span>Tarta Toffee</span><i>✦</i><span>Tropical Break</span><i>✦</i>
+    <span>Pistacho Cream Latte</span><i>✦</i><span>Roll de Canela</span><i>✦</i><span>Copa Helada Oreo</span><i>✦</i><span>Affogato Dubai</span><i>✦</i><span>Croissants Smasheados</span><i>✦</i><span>Tarta Toffee</span><i>✦</i><span>Tropical Break</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ANTOJOS -->
+<section class="section section--antojos" id="antojos" aria-labelledby="t-antojos">
+  <svg class="bean bean--a1" data-speed=".1" aria-hidden="true"><use href="#i-bean"></use></svg>
+  <svg class="bean bean--a2" data-speed="-.08" aria-hidden="true"><use href="#i-bean"></use></svg>
+  <div class="section__head">
+    <p class="eyebrow reveal">Los más pedidos</p>
+    <h2 id="t-antojos" data-split>Antojos <em>de la casa</em></h2>
+    <p class="section__sub reveal">Los que vuelan de la vitrina. Tocá cualquiera para verlo de cerca.</p>
+  </div>
+  <div class="rail-wrap">
+    <button type="button" class="rail-arrow rail-arrow--prev" data-rail="-1" aria-label="Ver anteriores"><svg class="icon" aria-hidden="true"><use href="#i-chev"></use></svg></button>
+    <div class="rail stagger" id="featured" tabindex="0" aria-label="Productos destacados, desplazable"></div>
+    <button type="button" class="rail-arrow rail-arrow--next" data-rail="1" aria-label="Ver siguientes"><svg class="icon" aria-hidden="true"><use href="#i-chev"></use></svg></button>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section section--menu" id="menu" aria-labelledby="t-menu">
+  <div class="section__head">
+    <p class="eyebrow reveal">Nuestra carta</p>
+    <h2 id="t-menu" data-split>El <em>menú</em></h2>
+    <p class="section__sub reveal">Todo se prepara al momento. Tocá un producto para verlo o sumalo con +.</p>
+  </div>
+  <div class="menu-tools" id="menuTools">
+    <div class="chips" id="chips" aria-label="Categorías del menú"><span class="chips__indicator" aria-hidden="true"></span></div>
+    <label class="search">
+      <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+      <span class="sr-only">Buscar en el menú</span>
+      <input type="search" id="search" placeholder="Buscar: pistacho, brownie, latte…" autocomplete="off" enterkeyhint="search">
+      <small id="searchCount" aria-live="polite"></small>
+    </label>
+  </div>
+  <div id="menuBody"></div>
+  <p class="empty" id="empty" hidden>No encontramos nada con ese nombre. Probá con otra palabra.</p>
+</section>
+
+<!-- COMBOS -->
+<section class="section section--dark" id="combos" aria-labelledby="t-combos">
+  <svg class="wave wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v40c160 30 320 40 480 20s320-50 480-30 320 50 480 30V0Z"/></svg>
+  <div class="section__head">
+    <p class="eyebrow eyebrow--light reveal">Desayunos & meriendas</p>
+    <h2 id="t-combos" data-split>Combos <em>break</em></h2>
+    <p class="section__sub reveal">Todos incluyen café con leche y jugo de naranja natural.</p>
+  </div>
+  <div class="combos stagger" id="combosGrid"></div>
+  <svg class="wave wave--bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V40c160-30 320-40 480-20s320 50 480 30 320-50 480-30v60Z"/></svg>
+</section>
+
+<!-- SORPRESA BREAK -->
+<section class="sorpresa" id="sorpresa" aria-labelledby="t-sorpresa">
+  <div class="confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="sorpresa__inner">
+    <div class="sorpresa__copy">
+      <span class="sorpresa__tag reveal">Tu bebida + un regalito</span>
+      <h2 id="t-sorpresa" class="reveal">Sorpresa Break</h2>
+      <p class="reveal">Tu bebida favorita viene con una sorpresa. Elegí del Menú Sorpresa y llevate el vaso de la casa con un regalito adentro.</p>
+      <ul class="sorpresa__list stagger" id="sorpresaList"></ul>
+    </div>
+    <div class="sorpresa__photos reveal reveal--right">
+      <img src="img/m-sorpresa-break-4.jpg" alt="Vaso Sorpresa Break junto a un peluche de colores" loading="lazy" decoding="async">
+      <img src="img/sorpresa-break.jpg" alt="Dos vasos Sorpresa Break con moño" loading="lazy" decoding="async">
+      <img src="img/m-sorpresa-break-2.jpg" alt="Vaso Sorpresa Break con un elefante de peluche" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<!-- CUMPLES -->
+<section class="section cumples" id="cumples" aria-labelledby="t-cumples">
+  <div class="section__head">
+    <span class="candle reveal" aria-hidden="true"><i class="candle__flame"></i><i class="candle__stick"></i></span>
+    <p class="eyebrow reveal">Happy Coffee</p>
+    <h2 id="t-cumples" data-split>Festejá tu cumple<br><em>con nosotros</em></h2>
+    <p class="section__sub reveal">Un rincón cálido para compartir con quienes más querés. Traé tu DNI: vale festejar hasta 7 días antes o después de tu cumple.</p>
+  </div>
+
+  <div class="cumples__grid stagger">
+    <article class="party" data-type="happy" style="--i:0">
+      <div class="party__img"><img src="img/cumple-mini-torta.jpg" alt="Mini torta de chocolate con una velita, junto a un café con leche" loading="lazy" decoding="async"><span class="party__gift">Mini torta de regalo</span></div>
+      <div class="party__body">
+        <h3>Happy Coffee</h3>
+        <p>Si es tu cumple, venite con 3 amigos o más y te regalamos una mini torta con velita.</p>
+        <ul class="party__list">
+          <li>Desde 4 personas</li>
+          <li>Fondo especial para tus fotos</li>
+          <li>1 consumición mínima por persona (bebida + comida)</li>
+        </ul>
+        <button type="button" class="btn btn--dark" data-reserve="happy">Reservar mi cumple</button>
+      </div>
+    </article>
+
+    <article class="party party--kids" data-type="kids" style="--i:1">
+      <div class="party__img"><img src="img/sorpresa-break.jpg" alt="Dos vasos Sorpresa Break con moño rojo" loading="lazy" decoding="async"><span class="party__gift">Sorpresa Break de regalo</span></div>
+      <div class="party__body">
+        <h3>Happy Coffee <em>Kids</em></h3>
+        <p>Para los más peques también hay festejo: el cumpleañero se lleva su vaso Sorpresa Break.</p>
+        <ul class="party__list">
+          <li>Desde 4 personas</li>
+          <li>Sorpresitas para los invitados (opcional)</li>
+          <li>1 consumición mínima por persona (bebida + comida)</li>
+        </ul>
+        <button type="button" class="btn btn--dark" data-reserve="kids">Reservar cumple kids</button>
+      </div>
+    </article>
+
+    <article class="party" data-type="torta" style="--i:2">
+      <div class="party__img"><img src="img/cumple-torta.jpg" alt="Torta de cumpleaños con chantilly y frutas frescas" loading="lazy" decoding="async"><span class="party__gift">Por pedido</span></div>
+      <div class="party__body">
+        <h3>Tortas de cumpleaños</h3>
+        <p>Hechas con amor, como las imaginás. Consultanos con tiempo y la armamos para vos.</p>
+        <ul class="party__list">
+          <li>Bizcochuelo de vainilla o chocolate</li>
+          <li>Chantilly y frutas frescas</li>
+          <li>Pedila con anticipación</li>
+        </ul>
+        <button type="button" class="btn btn--dark" data-reserve="torta">Encargar torta</button>
+      </div>
+    </article>
+  </div>
+
+  <form class="reserve reveal" id="reserveForm" novalidate>
+    <div class="reserve__head">
+      <h3>Armá tu <em>reserva</em></h3>
+      <p>Completá los datos y te abrimos WhatsApp con el mensaje listo. Sujeto a disponibilidad.</p>
+    </div>
+    <fieldset class="seg seg--3">
+      <legend class="sr-only">¿Qué querés reservar?</legend>
+      <label><input type="radio" name="type" value="happy" checked><span>Happy Coffee</span></label>
+      <label><input type="radio" name="type" value="kids"><span>Happy Coffee Kids</span></label>
+      <label><input type="radio" name="type" value="torta"><span>Torta</span></label>
+    </fieldset>
+    <div class="reserve__fields">
+      <label class="field"><span>Fecha</span><input type="date" name="date" required></label>
+      <label class="field"><span id="peopleLabel">Personas</span><input type="number" name="people" min="4" max="60" value="4" required inputmode="numeric"></label>
+      <label class="field"><span>Tu nombre</span><input name="name" required maxlength="40" autocomplete="given-name" placeholder="¿A nombre de quién?"></label>
+      <label class="field reserve__note"><span>Comentario (opcional)</span><input name="note" maxlength="120" placeholder="Ej: horario, sabor de torta…"></label>
+    </div>
+    <p class="reserve__error" id="reserveError" role="alert" hidden></p>
+    <button class="btn btn--wa" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Reservar por WhatsApp</button>
+  </form>
+</section>
+
+<!-- FRASE -->
+<section class="quote" aria-label="Frase de la casa">
+  <div class="quote__bg" data-speed=".15"><img src="img/cafe-breve-y-medialunas.jpg" alt="" loading="lazy" decoding="async"></div>
+  <blockquote class="reveal reveal--zoom">
+    <p>Ir por un café no es un gasto,<br><em>es una inversión para tu salud mental.</em></p>
+    <footer>— Coffee Break</footer>
+  </blockquote>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="section" id="instagram" aria-labelledby="t-ig">
+  <div class="section__head">
+    <p class="eyebrow reveal">@coffeebreakobera</p>
+    <h2 id="t-ig" data-split>Seguinos en <em>Instagram</em></h2>
+    <p class="section__sub reveal">Novedades, cumples, boxs para regalar y todo lo que sale del horno.</p>
+  </div>
+  <ul class="stats">
+    <li class="counter" data-count="10000" data-prefix="+"><b>+0</b><span>seguidores</span></li>
+    <li class="counter" id="productCount" data-count="0"><b>0</b><span>productos en carta</span></li>
+    <li class="counter" data-count="6"><b>0</b><span>días a la semana</span></li>
+  </ul>
+  <div class="gallery stagger" id="gallery"></div>
+  <div class="center reveal"><a class="btn btn--dark js-ig" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>Ver perfil de Instagram</a></div>
+</section>
+
+<!-- VISITANOS -->
+<section class="visit" id="visitanos" aria-labelledby="t-visit">
+  <div class="visit__card reveal reveal--left">
+    <img class="visit__logo" src="img/coffee-break-logo.png" alt="" loading="lazy">
+    <h2 id="t-visit">Te esperamos <em>en el mejor lugar</em></h2>
+    <ul class="visit__info">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span>Dirección</span><a class="js-maps" href="#" target="_blank" rel="noopener">Buenos Aires 228, Oberá, Misiones</a></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Horario</span><p>Lunes a sábados · 8:00–11:30 & 16:30–20:30</p></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg><span>Pedidos</span><a class="js-wa" href="#">WhatsApp 3755 659505</a></li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-cake"></use></svg><span>Cumples</span><a href="#cumples">Happy Coffee: mini torta de regalo en tu cumple</a></li>
+    </ul>
+    <div class="visit__cta">
+      <a class="btn btn--dark js-wa" href="#"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Escribinos</a>
+      <a class="btn btn--outline js-maps" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Cómo llegar</a>
+    </div>
+  </div>
+  <div class="visit__photo reveal reveal--wipe">
+    <img src="img/local-fachada.jpg" alt="Fachada de Coffee Break en Buenos Aires 228, con su puerta de madera y el cartel del logo" loading="lazy" decoding="async">
+    <span class="visit__sticker">Buenos Aires<br><em>228</em></span>
+  </div>
+  <div class="visit__map reveal reveal--wipe">
+    <iframe title="Mapa: Coffee Break, Buenos Aires 228, Oberá, Misiones" src="https://maps.google.com/maps?q=Buenos+Aires+228,+Ober%C3%A1,+Misiones,+Argentina&amp;z=17&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <div class="visit__mapcard">
+      <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+      <div><b>Coffee Break</b><span>Buenos Aires 228, Oberá</span></div>
+      <a class="btn btn--dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Buenos+Aires+228,+Ober%C3%A1,+Misiones,+Argentina" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <svg class="wave wave--footer" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v40c160 30 320 40 480 20s320-50 480-30 320 50 480 30V0Z"/></svg>
+  <img src="img/coffee-break-logo-crema.png" alt="Coffee Break" loading="lazy">
+  <p class="footer__quote">“Todo tiene su tiempo.” Eclesiastés 3:1</p>
+  <nav class="footer__links" aria-label="Redes">
+    <a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+    <a class="js-wa" href="#" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+    <a class="js-maps" href="#" target="_blank" rel="noopener" aria-label="Ubicación en Google Maps"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg></a>
+  </nav>
+  <p class="footer__small">Precios en pesos argentinos. 10% de descuento abonando en efectivo.</p>
+  <p class="footer__credit">Desarrollado por <a href="https://www.instagram.com/teko.software/" target="_blank" rel="noopener">Teko Software</a></p>
+</footer>
+
+<!-- Volver arriba (se llena como una taza a medida que bajás) -->
+<button type="button" class="to-top" id="toTop" aria-label="Volver arriba">
+  <svg class="to-top__ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><circle cx="26" cy="26" r="23"/></svg>
+  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+</button>
+
+<!-- Barra del pedido (celular) -->
+<button type="button" class="cartbar" id="cartbar" hidden>
+  <span class="cartbar__count" id="cartbarCount">0</span>
+  <span>Ver mi pedido</span>
+  <b id="cartbarTotal">$0</b>
+</button>
+
+<!-- FICHA DE PRODUCTO -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-describedby="mDesc">
+    <button type="button" class="icon-btn modal__close" data-close aria-label="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <div class="modal__media" id="mMedia"></div>
+    <div class="modal__body">
+      <div class="modal__meta"><p class="eyebrow" id="mCat"></p><span id="mTag"></span></div>
+      <h3 id="mTitle"></h3>
+      <p class="modal__desc" id="mDesc"></p>
+      <label class="field"><span>Aclaraciones (opcional)</span><input id="mNote" maxlength="80" placeholder="Ej: con leche deslactosada, sin azúcar…"></label>
+      <div class="modal__buy">
+        <div class="qty" role="group" aria-label="Cantidad">
+          <button type="button" data-q="-1" aria-label="Uno menos"><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg></button>
+          <output id="mQty" aria-live="polite">1</output>
+          <button type="button" data-q="1" aria-label="Uno más"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+        </div>
+        <button type="button" class="btn btn--dark btn--block" id="mAdd">Agregar · <span id="mPrice"></span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PANEL DEL PEDIDO: paso 1 (productos) → paso 2 (datos y envío) -->
+<aside class="drawer is-empty" id="drawer" aria-hidden="true" data-step="1">
+  <div class="drawer__backdrop" data-close-cart></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer__head">
+      <button type="button" class="icon-btn drawer__back" id="backToCart" aria-label="Volver al pedido"><svg class="icon" aria-hidden="true"><use href="#i-chev"></use></svg></button>
+      <div class="drawer__titles">
+        <h3 id="drawerTitle">Tu pedido</h3>
+        <small id="drawerCount"></small>
+      </div>
+      <button type="button" class="icon-btn" data-close-cart aria-label="Cerrar pedido"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </div>
+    <ol class="drawer__progress" aria-hidden="true"><li class="is-on">Pedido</li><li>Datos</li></ol>
+
+    <div class="drawer__empty">
+      <div class="drawer__cup" aria-hidden="true">
+        <svg class="steam" viewBox="0 0 60 50"><path d="M15 48c-6-8 6-12 0-22s6-14 0-24"/><path d="M30 48c-6-8 6-12 0-22s6-14 0-24"/><path d="M45 48c-6-8 6-12 0-22s6-14 0-24"/></svg>
+        <img src="img/coffee-break-logo.png" alt="">
+      </div>
+      <p>Tu pedido está vacío.<br>¿Un cafecito con algo dulce?</p>
+      <button type="button" class="btn btn--dark" data-close-cart data-goto="#antojos">Ver antojos</button>
+    </div>
+
+    <div class="drawer__steps">
+      <!-- Paso 1: productos y totales según forma de pago -->
+      <section class="drawer__step" id="stepCart" aria-label="Productos del pedido">
+        <ul class="drawer__items" id="cartItems"></ul>
+        <div class="drawer__foot">
+          <div class="paycompare">
+            <div class="paycompare__opt paycompare__opt--best"><span>En efectivo <small>10% OFF</small></span><b id="tCash">$0</b></div>
+            <div class="paycompare__opt"><span>Con transferencia</span><b id="tTransfer">$0</b></div>
+          </div>
+          <button type="button" class="btn btn--dark btn--block" id="toCheckout">Confirmar pedido <svg class="icon" aria-hidden="true"><use href="#i-chev"></use></svg></button>
+          <button class="link-btn" type="button" id="clearCart">Vaciar pedido</button>
+        </div>
+      </section>
+
+      <!-- Paso 2: datos de entrega, forma de pago y envío por WhatsApp -->
+      <section class="drawer__step" id="stepCheckout" aria-label="Datos del pedido">
+        <form class="drawer__form" id="cartForm" novalidate>
+          <fieldset class="seg">
+            <legend class="drawer__label">¿Cómo lo recibís?</legend>
+            <label><input type="radio" name="mode" value="Retiro en el local" checked><span>Retiro en el local</span></label>
+            <label><input type="radio" name="mode" value="Envío (a coordinar)"><span>Envío a coordinar</span></label>
+          </fieldset>
+          <label class="field"><span>Tu nombre</span><input name="name" required maxlength="40" autocomplete="given-name" placeholder="¿A nombre de quién?"></label>
+          <label class="field" id="addrField" hidden><span>Dirección</span><input name="addr" maxlength="80" autocomplete="street-address" placeholder="Calle, número, referencia"></label>
+          <fieldset class="seg">
+            <legend class="drawer__label">¿Cómo pagás?</legend>
+            <label><input type="radio" name="pay" value="cash" checked><span>Efectivo <small>-10%</small></span></label>
+            <label><input type="radio" name="pay" value="transfer"><span>Transferencia</span></label>
+          </fieldset>
+          <div class="totals">
+            <div><span id="tItems">Productos</span><span id="tSub">$0</span></div>
+            <div class="totals__off" id="tOffRow"><span>Descuento efectivo</span><span id="tOff">-$0</span></div>
+            <div class="totals__grand"><span>Total</span><span id="tTotal" aria-live="polite">$0</span></div>
+          </div>
+          <button class="btn btn--wa btn--block" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Enviar pedido por WhatsApp</button>
+          <button class="link-btn" type="button" id="editOrder">Modificar el pedido</button>
+        </form>
+      </section>
+    </div>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast__cup" aria-hidden="true"><svg class="icon"><use href="#i-bag"></use></svg></span><span class="toast__msg"></span>
+</div>
+
+<noscript><p class="noscript">Para armar tu pedido necesitás tener JavaScript activado. También podés escribirnos al WhatsApp 3755 659505.</p></noscript>
+
+<!-- Datos → núcleo → interfaz → arranque -->
+<script src="js/data/menu.js?v=1.5.1" defer></script>
+<script src="js/core/utils.js?v=1.5.1" defer></script>
+<script src="js/core/catalog.js?v=1.5.1" defer></script>
+<script src="js/core/cart.js?v=1.5.1" defer></script>
+<script src="js/core/order.js?v=1.5.1" defer></script>
+<script src="js/core/schedule.js?v=1.5.1" defer></script>
+<script src="js/ui/dom.js?v=1.5.1" defer></script>
+<script src="js/ui/render.js?v=1.5.1" defer></script>
+<script src="js/ui/effects.js?v=1.5.1" defer></script>
+<script src="js/ui/waves.js?v=1.5.1" defer></script>
+<script src="js/ui/nav.js?v=1.5.1" defer></script>
+<script src="js/ui/menu-filter.js?v=1.5.1" defer></script>
+<script src="js/ui/order-ui.js?v=1.5.1" defer></script>
+<script src="js/ui/reservations.js?v=1.5.1" defer></script>
+<script src="js/app.js?v=1.5.1" defer></script>
+</body>
+</html>

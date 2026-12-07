@@ -1,0 +1,3 @@
+# Demo: no indexar hasta la aprobación de Coffee Break.
+User-agent: *
+Disallow: /
